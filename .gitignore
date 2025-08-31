@@ -1,0 +1,16 @@
+/.ipynb_checkpoints
+/catboost_info
+/ml_env
+/submission_rf.csv
+/submission_rf_corrected.csv
+/submission_rf_corrected_more.csv
+/submission_rf_hypertuned.csv
+/submission_rf_less_features.csv
+/submission_rf_more_features.csv
+/submission_rf_stacked.csv
+/test.pq
+/test_processed.pq
+/test_processed_v2.pq
+/train.pq
+/train_processed.pq
+/train_processed_v2.pq
